@@ -1,0 +1,10 @@
+pymongo
+osmnx
+geopandas
+shapely
+fiona
+requests
+faker
+pandas
+tqdm
+python-dotenv
